@@ -1,0 +1,35 @@
+.navbar ul li {
+    position: relative;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    min-width: 180px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.dropdown ul {
+    display: block;
+    flex-direction: column;
+    background-color: rgb(212, 94, 94);
+}
+
+.dropdown ul li {
+    padding: 10px;
+    color: #0b5394;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+}
+
+.dropdown ul li:hover {
+    background: #f2f2f2;
+}
+
+.navbar ul li:hover .dropdown {
+    display: block;
+}

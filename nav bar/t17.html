@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Government Hospital</title>
+
+<link rel="stylesheet" href="t17.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="top-bar">
+
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <div class="left">
+            <img src="img/logohos.jpg" alt="Hospital Logo">
+            <span>GOVERNMENT HOSPITAL</span>
+        </div>
+
+        <div class="mid">
+            <ul>
+                <li><a href="#">Self Registration</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <nav class="navbar">
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+
+            <li class="dropdown-parent">
+                <a href="#">Services</a>
+
+                <div class="dropdown">
+                    <ul>
+                        <li class="sub-parent">
+                            Neurology
+
+                            <div class="dropdown2">
+                                <ul>
+                                    <li>Brain</li>
+                                    <li>Spinal cord</li>
+                                    <li>Peripheral nerves</li>
+                                    <li>Muscles</li>
+                                </ul>
+                            </div>
+                        </li>
+
+                        <li>Orthopedics</li>
+                        <li>Pulmonology</li>
+                        <li>Gynecology</li>
+                    </ul>
+                </div>
+
+            </li>
+
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="login">
+            <a href="#">Login</a>
+        </div>
+
+    </nav>
+
+</header>
+
+<script>
+function toggleMenu(){
+    document.querySelector(".navbar").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
